@@ -1,0 +1,2 @@
+dataset,model,split,mae,rmse,mape,r2,bias_pred_minus_actual,epochs_ran,hidden_size,sequence_length
+appliances,LSTM_optional,test,87.07652387619018,148.59649737091365,55.50348061944902,-0.02233781990439887,-41.905507755279544,9,24,24

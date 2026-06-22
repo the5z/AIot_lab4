@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "appliances",
+    "best_model_by_val_mae": "Ridge_alpha_1",
+    "best_model_test_mae": 38.015745807449456,
+    "last_value_test_mae": 41.54158215010142,
+    "mae_improvement_vs_last_value_percent": 8.487486899059657,
+    "best_model_test_rmse": 79.74976109179192,
+    "best_model_test_mape": 33.77796983362019,
+    "best_model_test_r2": 0.22446404426662492
+  },
+  {
+    "dataset": "co2",
+    "best_model_by_val_mae": "LastValue_baseline",
+    "best_model_test_mae": 30.489381753188724,
+    "last_value_test_mae": 30.489381753188724,
+    "mae_improvement_vs_last_value_percent": 0.0,
+    "best_model_test_rmse": 70.5063200634811,
+    "best_model_test_mape": 2.596961355568602,
+    "best_model_test_r2": 0.9489800962048875
+  }
+]
